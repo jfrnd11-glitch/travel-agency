@@ -1,0 +1,31 @@
+{
+  "name": "travel-agency",
+  "version": "1.0.0",
+  "description": "",
+  "main": "vite.config.js",
+  "scripts": {
+    "start": "vite",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jfrnd11-glitch/travel-agency.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/jfrnd11-glitch/travel-agency/issues"
+  },
+  "homepage": "https://github.com/jfrnd11-glitch/travel-agency#readme",
+  "devDependencies": {
+    "sass": "^1.109.0",
+    "vite": "^8.4.4"
+  },
+  "dependencies": {
+    "@floating-ui/dom": "^1.8.0",
+    "bootstrap": "^5.3.9",
+    "vanilla-calendar-pro": "^3.4.3"
+  }
+}

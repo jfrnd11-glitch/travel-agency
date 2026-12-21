@@ -1,0 +1,16 @@
+
+// ========================================
+// TRAVelsy - MAIN SCSS
+// ========================================
+
+// Bootstrap Functions
+@import "bootstrap/scss/functions";
+
+// Custom Variables
+@import "./variables";
+
+// Bootstrap
+@import "bootstrap/scss/bootstrap";
+
+// Custom Styles
+@import "./custom";

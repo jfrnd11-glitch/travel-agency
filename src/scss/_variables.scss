@@ -1,0 +1,46 @@
+
+// ========================================
+// TRAVelsy - DESIGN VARIABLES
+// ========================================
+
+// Brand Colors
+$primary: #4691F2;
+$white: #FFFFFF;
+$black: #000000;
+
+// Gray Colors
+$gray-5: #E0E0E0;
+$gray-4: #C4C4C4;
+$gray-3: #6C6C6C;
+$gray-2: #5B5B5B;
+$gray-1: #333333;
+
+// Additional Text Color
+$ink: #1A1313;
+
+// ========================================
+// BOOTSTRAP CUSTOMIZATION
+// ========================================
+
+// Font Family
+$font-family-sans-serif: 'Mulish', sans-serif;
+$headings-font-family: 'Space Grotesk', sans-serif;
+
+// Body
+$body-color: $gray-1;
+$body-bg: $white;
+
+// Border
+$border-radius: 0.5rem;
+
+// Spacing
+$spacer: 1rem;
+
+$spacers: (
+  0: 0,
+  1: $spacer * .25,
+  2: $spacer * .5,
+  3: $spacer,
+  4: $spacer * 1.5,
+  5: $spacer * 3
+);
